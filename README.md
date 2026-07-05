@@ -1,6 +1,8 @@
-# Leetcode Java 知识点合并笔记
+# LeetCode Java Notes
 
-这份笔记合并自 `LeetcodePoints` 和 `Leetcode-Key-Points` 两个仓库。整理方式是：以较详细的 Java API 笔记为主体，把另一个仓库里的关键记忆点、易错点和独有专题补进对应章节。
+这是一份面向 LeetCode 刷题的 Java 知识点笔记，合并整理自 `LeetcodePoints` 和 `Leetcode-Key-Points` 两个仓库。
+
+内容以常见 Java API 和刷题高频数据结构为主线，覆盖数组、集合、哈希表、栈、队列、堆、字符串和回溯。整理时保留了详细示例，也把容易混淆的短记忆点和踩坑提醒合并到对应章节。
 
 ## 目录
 
